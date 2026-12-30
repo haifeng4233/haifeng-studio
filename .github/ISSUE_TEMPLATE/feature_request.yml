@@ -1,0 +1,18 @@
+name: 功能建议
+description: 说明希望改善的使用场景
+body:
+  - type: markdown
+    attributes:
+      value: 请使用脱敏或虚构示例，避免提交账号资料或用户素材。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景与当前问题
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: 期望的能力及优先级建议
+    validations:
+      required: true

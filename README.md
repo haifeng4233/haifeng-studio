@@ -29,6 +29,29 @@
 
 这段 24 秒录屏从字幕设置返回自动模式，展示点击“一键自动处理”后的日志和任务进度。完整操作与原片、成片试听见[新版 B 站官方教程](https://www.bilibili.com/video/BV1yq21zqEpB)。
 
+### 分屏视频展示
+
+<table>
+<tr>
+<th width="50%">英语原声与中文译制对比</th>
+<th width="50%">海风声影 Studio 官方完整功能介绍与操作教程</th>
+</tr>
+<tr>
+<td>
+
+https://github.com/user-attachments/assets/8ea418e2-05f9-4d12-b8ec-c1a4778ef32c
+
+</td>
+<td>
+
+https://github.com/user-attachments/assets/7e9df089-35b0-4309-9def-58cae24e332a
+
+</td>
+</tr>
+</table>
+
+左侧视频对比英语原声与中文配音。右侧为官方教程的 36 秒分屏片段。
+
 ## 本地运行与可选外部模型
 
 Windows 便携发行包已整合运行环境、工具及内置模型。选择内置模型，可用本机硬件完成主要译制流程，免于为这些本地推理购买云端积分。处理速度取决于素材、CPU、GPU、内存和磁盘。下载、授权、更新、在线体验及用户配置的外部服务可能需要联网。

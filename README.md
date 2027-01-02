@@ -4,16 +4,6 @@
 
 [官方网站](https://haifengpro.com/) · [在线体验](https://haifengpro.com/try/) · [安装与首次启动](docs/安装与首次启动.md)
 
-## 视频译制效果展示
-
-### 1. 英语原声与中文译制效果
-
-https://github.com/user-attachments/assets/049b1c3d-222c-4119-abf6-abcd967b19a6
-
-### 2. 海风声影 Studio 官方完整功能介绍与操作教程
-
-https://github.com/user-attachments/assets/765147eb-2874-4518-aa8a-b57b57cdd76b
-
 ## 软件界面
 
 ![海风声影 Studio 主界面及完整导航](assets/screenshots/full-window/main-interface.png)

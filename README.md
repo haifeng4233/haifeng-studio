@@ -2,6 +2,25 @@
 
 **面向 Windows 的本地 AI 视频翻译、配音与成片工具。** 用一个桌面工作流程完成语音识别、翻译、角色配音、字幕与成片。适合制作访谈、课程、知识视频和海外内容。
 
+## 分屏视频展示
+
+<table>
+<tr>
+<th width="50%">英语原声与中文译制对比</th>
+<th width="50%">**英文转中文 · 中文转英文**</th>
+</tr>
+<tr>
+<td>
+<video src="https://github.com/user-attachments/assets/8ea418e2-05f9-4d12-b8ec-c1a4778ef32c" controls></video>
+</td>
+<td>
+<video src="https://github.com/user-attachments/assets/7e9df089-35b0-4309-9def-58cae24e332a" controls></video>
+</td>
+</tr>
+</table>
+
+左侧展示英语原声与中文译制成片的分屏对比。右侧展示双人对话的双向译制效果：英文原片转中文成片，以及中文原片转英文成片。
+
 [官方网站](https://haifengpro.com/) · [在线体验](https://haifengpro.com/try/) · [安装与首次启动](docs/安装与首次启动.md)
 
 ## 软件界面
@@ -15,25 +34,6 @@
 ![自动模式运行中，真实任务进度变化](assets/demo/auto-run.gif)
 
 这段 24 秒录屏从字幕设置返回自动模式，展示点击“一键自动处理”后的日志和任务进度。完整操作与原片、成片试听见[新版 B 站官方教程](https://www.bilibili.com/video/BV1yq21zqEpB)。
-
-### 分屏视频展示
-
-<table>
-<tr>
-<th width="50%">英语原声与中文译制对比</th>
-<th width="50%">双人对话双向译制实机演示｜英文转中文 · 中文转英文</th>
-</tr>
-<tr>
-<td>
-<video src="https://github.com/user-attachments/assets/8ea418e2-05f9-4d12-b8ec-c1a4778ef32c" controls></video>
-</td>
-<td>
-<video src="https://github.com/user-attachments/assets/7e9df089-35b0-4309-9def-58cae24e332a" controls></video>
-</td>
-</tr>
-</table>
-
-左侧展示英语原声与中文译制成片的分屏对比。右侧展示英语双人对话原片转成中文成片，以及中文双人对话原片转成英文成片的双向译制效果。
 
 ## 能做什么
 

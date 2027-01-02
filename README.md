@@ -10,6 +10,31 @@
 
 完整窗口取自实际软件录屏，保留导航、文件路径、日志和任务状态。参见[界面与演示图集](docs/界面与演示.md)。
 
+## 真实操作演示
+
+![自动模式运行中，真实任务进度变化](assets/demo/auto-run.gif)
+
+这段 24 秒录屏从字幕设置返回自动模式，展示点击“一键自动处理”后的日志和任务进度。完整操作与原片、成片试听见[新版 B 站官方教程](https://www.bilibili.com/video/BV1yq21zqEpB)。
+
+### 分屏视频展示
+
+<table>
+<tr>
+<th width="50%">英语原声与中文译制对比</th>
+<th width="50%">双人对话双向译制实机演示｜英文转中文 · 中文转英文</th>
+</tr>
+<tr>
+<td>
+<video src="https://github.com/user-attachments/assets/8ea418e2-05f9-4d12-b8ec-c1a4778ef32c" controls></video>
+</td>
+<td>
+<video src="https://github.com/user-attachments/assets/7e9df089-35b0-4309-9def-58cae24e332a" controls></video>
+</td>
+</tr>
+</table>
+
+左侧展示英语原声与中文译制成片的分屏对比。右侧展示英语双人对话原片转成中文成片，以及中文双人对话原片转成英文成片的双向译制效果。
+
 ## 能做什么
 
 | 功能 | 适合的任务 |
@@ -22,35 +47,6 @@
 | TTS 语音合成 | 将普通文本或带时间码的 SRT 生成语音 |
 | 字幕设置与自动裁剪 | 调整字幕外观和位置，自动裁剪成片中持续时间过长的静音与停顿 |
 | 模型配置 | 独立选择翻译与语音模型，按需使用内置模型或兼容的外部服务 |
-
-## 真实操作演示
-
-![自动模式运行中，真实任务进度变化](assets/demo/auto-run.gif)
-
-这段 24 秒录屏从字幕设置返回自动模式，展示点击“一键自动处理”后的日志和任务进度。完整操作与原片、成片试听见[新版 B 站官方教程](https://www.bilibili.com/video/BV1yq21zqEpB)。
-
-### 分屏视频展示
-
-<table>
-<tr>
-<th width="50%">英语原声与中文译制对比</th>
-<th width="50%">海风声影 Studio 官方完整功能介绍与操作教程</th>
-</tr>
-<tr>
-<td>
-
-https://github.com/user-attachments/assets/8ea418e2-05f9-4d12-b8ec-c1a4778ef32c
-
-</td>
-<td>
-
-https://github.com/user-attachments/assets/7e9df089-35b0-4309-9def-58cae24e332a
-
-</td>
-</tr>
-</table>
-
-左侧视频对比英语原声与中文配音。右侧为官方教程的 36 秒分屏片段。
 
 ## 本地运行与可选外部模型
 

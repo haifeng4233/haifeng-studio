@@ -11,10 +11,10 @@
 </tr>
 <tr>
 <td>
-<video src="https://github.com/user-attachments/assets/8ea418e2-05f9-4d12-b8ec-c1a4778ef32c" controls></video>
+<video src="https://github.com/user-attachments/assets/868b70d3-d952-4a87-a62b-9e441cad0533" controls></video>
 </td>
 <td>
-<video src="https://github.com/user-attachments/assets/7e9df089-35b0-4309-9def-58cae24e332a" controls></video>
+<video src="https://github.com/user-attachments/assets/554e31bc-7eb5-4c0b-8c5f-0d2815386def" controls></video>
 </td>
 </tr>
 </table>
@@ -71,4 +71,3 @@ Windows 便携发行包已整合运行环境、工具及内置模型。选择内
 ## 适用场景与相关功能
 
 适用于外语视频中文配音、视频翻译与本地化、中文及其他语言视频英文出海、多人对话配音、参考音色克隆、人声与背景音分离、SRT 时间轴语音合成及字幕制作。适合访谈、课程、知识分享和其他拥有合法使用权的视频素材。
-
